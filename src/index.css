@@ -1,0 +1,102 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Light theme */
+  --bg: #F7F8FA;
+  --bg-card: #FFFFFF;
+  --bg-card-elevated: #F7F8FA;
+  --border: #E2E8F0;
+  --border-accent: rgba(78, 205, 196, 0.4);
+  --text: #0D1B2A;
+  --text-secondary: #4A5568;
+  --text-muted: #A0AEC0;
+  --accent: #4ECDC4;
+  --accent-dim: rgba(78, 205, 196, 0.12);
+  --accent-dimmer: rgba(78, 205, 196, 0.06);
+  --navy: #0D1B2A;
+  --error: #E53E3E;
+  --error-dim: rgba(229, 62, 62, 0.08);
+  --warning: #DD6B20;
+  --success: #4ECDC4;
+  --shadow-card: 0 1px 3px rgba(13, 27, 42, 0.07), 0 1px 2px rgba(13, 27, 42, 0.04);
+  --shadow-card-hover: 0 4px 12px rgba(13, 27, 42, 0.1), 0 2px 4px rgba(13, 27, 42, 0.06);
+  --shadow-dropdown: 0 8px 24px rgba(13, 27, 42, 0.12);
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes progressBar {
+  from { width: 0%; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.step-enter {
+  animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+input, select, textarea {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Selection */
+::selection {
+  background: rgba(78, 205, 196, 0.2);
+  color: var(--text);
+}
